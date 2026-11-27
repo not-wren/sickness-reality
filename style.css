@@ -1,0 +1,10 @@
+*{
+    text-align: center;
+    color: rgb(52, 55, 3);
+}
+body{
+    background-image: url('https://neo-himeism.net/wordpress_v2/wp-content/uploads/2021/07/flower1177.jpg');
+    background-color: aliceblue;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
